@@ -1,218 +1,269 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <!-- ETAPA 1 · Tópico 6: escreva o Doctype na linha abaixo -->
-    <!-- (O Doctype já está na primeira linha acima) -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Barbearia Estilo & Tradição - Cortes clássicos, modernos e barba na navalha.">
-    <title>Barbearia Estilo & Tradição | Cortes e Barba</title>
-
-    <!-- ETAPA 6 · Tópico 20: link do Google Fonts (cole aqui) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-
-    <!-- ETAPA 5 · Tópico 15: ligue o CSS externo css/style.css -->
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Barbearia Estilo e Tradição — Cortes clássicos, navalha quente, visagismo e resenha autêntica desde 2016.">
+  <title>Estilo e Tradição · Barbearia Clássica</title>
+  
+  <!-- Google Fonts: Tipografia editorial clássica + leitura moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,600&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Favicon em SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💈</text></svg>">
+  
+  <!-- CSS Externo -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <!-- ETAPA 2 · CABEÇALHO (tópicos 10 e 11) -->
-    <header id="topo" class="cabecalho">
-        <div class="container cabecalho-conteudo">
-            <a href="#topo" class="marca">
-                <img src="img/logo.svg" alt="Logotipo da Barbearia" width="40">
-                <span>Estilo & Tradição</span>
-            </a>
-            <nav class="menu">
-                <ul>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#precos">Preços</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
+  <!-- CABEÇALHO FIXO -->
+  <header id="topo" class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="#topo" class="marca">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-label="Símbolo da Barbearia Estilo e Tradição">
+          <rect x="12" y="4" width="16" height="32" rx="8" stroke="#C8963E" stroke-width="2.5"/>
+          <path d="M13 13L27 19M13 21L27 27" stroke="#A63A2B" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="20" cy="4" r="3" fill="#C8963E"/>
+          <circle cx="20" cy="36" r="3" fill="#C8963E"/>
+        </svg>
+        <span>Estilo <strong>&amp;</strong> Tradição</span>
+      </a>
+
+      <nav class="menu">
+        <a href="#sobre">A Casa</a>
+        <a href="#servicos">Rituais</a>
+        <a href="#precos">Valores</a>
+        <a href="#contato">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO PRINCIPAL -->
+  <section class="hero">
+    <div class="container hero-conteudo">
+      <div class="hero-texto">
+        <span class="selo-hero">✦ Desde 2016 · Navalha &amp; Respeito</span>
+        <h1>Onde a navalha encontra a <span class="destaque">arte clássica</span>.</h1>
+        <p>
+          Mais que um corte de cabelo: oferecemos <strong>visagismo personalizado</strong>, 
+          <strong>barboterapia com toalha quente</strong> e um ambiente feito para desacelerar, 
+          com <em>café passado na hora e café gelado artesanal</em> por conta da casa.
+        </p>
+        <div class="hero-acoes">
+          <a href="#contato" class="botao">Reservar minha cadeira</a>
+          <span id="status-loja" class="status-badge">Verificando horário...</span>
         </div>
-    </header>
+      </div>
 
-    <main>
+      <div class="hero-ilustracao">
+        <!-- Ilustração SVG Exclusiva: Navalha Clássica e Tesoura -->
+        <svg viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Ilustração de navalha clássica dourada sobre brasão vintage">
+          <circle cx="160" cy="160" r="145" fill="#231D1A" stroke="#C8963E" stroke-width="3" stroke-dasharray="8 6"/>
+          <circle cx="160" cy="160" r="125" fill="#14110F" stroke="#5A4632" stroke-width="1.5"/>
+          <!-- Lâmina da navalha -->
+          <path d="M85 190 L215 110 L230 130 L100 215 Z" fill="#E8DFD1" stroke="#C8963E" stroke-width="2"/>
+          <path d="M92 202 L222 120" stroke="#9E8B70" stroke-width="1.5"/>
+          <!-- Cabo de madeira -->
+          <path d="M215 110 C245 95, 255 125, 230 140 L125 225 C110 235, 95 220, 110 205 Z" fill="#8C4A27" stroke="#C8963E" stroke-width="2"/>
+          <circle cx="222" cy="118" r="4" fill="#C8963E"/>
+          <text x="160" y="78" text-anchor="middle" fill="#C8963E" font-family="Playfair Display, serif" font-size="16" font-weight="bold" letter-spacing="3">ESTILO &amp; TRADIÇÃO</text>
+          <text x="160" y="262" text-anchor="middle" fill="#D4C7B4" font-family="Plus Jakarta Sans, sans-serif" font-size="12" letter-spacing="4">BARBEARIA ARTESANAL</text>
+        </svg>
+      </div>
+    </div>
+  </section>
 
-        <!-- ETAPA 2 · HERO (tópicos 8, 9 e 11) -->
-        <section class="hero">
-            <div class="container hero-conteudo">
-                <div class="hero-texto">
-                    <h1>O seu visual em boas mãos, <span class="destaque">do corte à barba</span>.</h1>
-                    <p>Especialistas em <strong>cortes clássicos</strong>, <strong>degradê moderno</strong> e <strong>barba na navalha</strong> com toalha quente e atendimento <em>sem pressa</em>.</p>
-                    <a href="#contato" class="botao">Agendar meu horário</a>
-                </div>
-                <div class="hero-imagem">
-                    <img src="img/hero.svg" alt="Ilustração de equipamentos de barbearia">
-                </div>
-            </div>
-        </section>
+  <!-- SEÇÃO SOBRE -->
+  <section id="sobre" class="secao">
+    <div class="container">
+      <h2>A Tradição da Nossa Casa</h2>
+      <p class="subtitulo">
+        Nascemos do desejo de resgatar o verdadeiro ofício dos barbeiros antigos, unindo técnicas 
+        tradicionais de navalha às tendências contemporâneas de corte masculino.
+      </p>
 
-        <!-- ETAPA 2 · SOBRE (tópico 9) -->
-        <section id="sobre" class="secao">
-            <div class="container">
-                <h2>Sobre a Estilo & Tradição</h2>
-                <p>Somos uma barbearia que une a técnica tradicional da navalha às tendências atuais de estilo masculino. Aqui, você encontra um ambiente acolhedor para cuidar do visual e relaxar.</p>
-                <h3>Como funciona o atendimento</h3>
-                <ol>
-                    <li>Escolha o serviço desejado na nossa tabela de preços.</li>
-                    <li>Preencha o formulário de agendamento abaixo.</li>
-                    <li>Receba a confirmação do seu horário por e-mail.</li>
-                    <li>Chegue, aproveite um café cortesia e renove o seu visual.</li>
-                </ol>
-            </div>
-        </section>
+      <div class="sobre-box">
+        <h3>Como funciona a experiência em 4 passos</h3>
+        <ol class="lista-passos">
+          <li><strong>Reserva sem fila:</strong> Você escolhe o serviço e o horário ideal no formulário abaixo.</li>
+          <li><strong>Consultoria de visagismo:</strong> Analisamos o formato do seu rosto e a textura dos fios antes de começar.</li>
+          <li><strong>Ritual completo:</strong> Corte preciso, toalha quente com óleos essenciais e acabamento na navalha.</li>
+          <li><strong>Finalização impecável:</strong> Aplicação de pomadas profissionais e dicas para manter o visual em casa.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
-        <!-- ETAPA 3 · SERVIÇOS (tópicos 9 e 11) -->
-        <section id="servicos" class="secao secao-clara">
-            <div class="container">
-                <h2>Nossos serviços</h2>
-                <div class="cards">
-                    <article class="card">
-                        <img src="img/icone-celular.svg" alt="Ícone de Cabelo" width="48">
-                        <h3>Cabelo</h3>
-                        <ul>
-                            <li>Corte clássico na tesoura</li>
-                            <li>Degradê (Fade) moderno</li>
-                            <li>Acabamento e penteado</li>
-                        </ul>
-                    </article>
-                    <article class="card">
-                        <img src="img/icone-notebook.svg" alt="Ícone de Barba" width="48">
-                        <h3>Barba</h3>
-                        <ul>
-                            <li>Toalha quente relaxante</li>
-                            <li>Alinhamento na navalha</li>
-                            <li>Hidratação e modelagem</li>
-                        </ul>
-                    </article>
-                    <article class="card">
-                        <img src="img/icone-rede.svg" alt="Ícone de Combos" width="48">
-                        <h3>Combos</h3>
-                        <ul>
-                            <li>Combo Cabelo + Barba</li>
-                            <li>Hidratação capilar profunda</li>
-                            <li>Design de sobrancelha</li>
-                        </ul>
-                    </article>
-                </div>
-            </div>
-        </section>
+  <!-- SEÇÃO SERVIÇOS (CARDS) -->
+  <section id="servicos" class="secao secao-escura">
+    <div class="container">
+      <h2>Nossos Rituais</h2>
+      <p class="subtitulo">Cada atendimento é executado com ferramentas esterilizadas e produtos de alta performance.</p>
 
-        <!-- ETAPA 3 · PREÇOS (tópico 12) -->
-        <section id="precos" class="secao">
-            <div class="container">
-                <h2>Tabela de preços</h2>
-                <table class="tabela">
-                    <thead>
-                        <tr>
-                            <th>Serviço</th>
-                            <th>Prazo</th>
-                            <th>Preço</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>Corte Clássico ou Moderno</td>
-                            <td>30 min</td>
-                            <td>R$ 45,00</td>
-                        </tr>
-                        <tr>
-                            <td>Barba Tradicional com Toalha Quente</td>
-                            <td>30 min</td>
-                            <td>R$ 35,00</td>
-                        </tr>
-                        <tr>
-                            <td>Combo Cabelo + Barba</td>
-                            <td>50 min</td>
-                            <td>R$ 75,00</td>
-                        </tr>
-                        <tr>
-                            <td>Acabamento (Pezinho)</td>
-                            <td>15 min</td>
-                            <td>R$ 20,00</td>
-                        </tr>
-                    </tbody>
-                    <tfoot>
-                        <tr>
-                            <td colspan="3">Café e água são cortesia da casa em todos os atendimentos!</td>
-                        </tr>
-                    </tfoot>
-                </table>
-            </div>
-        </section>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icone">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C8963E" stroke-width="2" aria-label="Ícone de tesoura">
+              <circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/>
+              <line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/>
+              <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+            </svg>
+          </div>
+          <h3>Corte Clássico &amp; Moderno</h3>
+          <ul>
+            <li>Degradê navalhado (Skin Fade)</li>
+            <li>Corte social na tesoura</li>
+            <li>Lavagem relaxante + finalização</li>
+          </ul>
+        </article>
 
-        <!-- ETAPA 4 · CONTATO (tópico 14) -->
-        <section id="contato" class="secao secao-clara">
-            <div class="container">
-                <h2>Agende seu horário</h2>
-                <form class="formulario">
-                    <fieldset>
-                        <legend>Seus dados</legend>
-                        <label for="nome">Nome completo</label>
-                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+        <article class="card">
+          <div class="card-icone">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C8963E" stroke-width="2" aria-label="Ícone de barboterapia">
+              <path d="M12 2v4M6.34 6.34l2.83 2.83M2 12h4M17.66 6.34l-2.83 2.83M22 12h-4"/>
+              <path d="M7 15a5 5 0 0 0 10 0c0-2-2-4-5-4s-5 2-5 4z"/>
+            </svg>
+          </div>
+          <h3>Barboterapia Real</h3>
+          <ul>
+            <li>Toalha quente com eucalipto</li>
+            <li>Alinhamento geométrico na navalha</li>
+            <li>Hidratação com balm pós-barba</li>
+          </ul>
+        </article>
 
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+        <article class="card">
+          <div class="card-icone">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#C8963E" stroke-width="2" aria-label="Ícone de coroa VIP">
+              <path d="M2 19h20M4 15l2-9 6 5 6-5 2 9H4z"/>
+            </svg>
+          </div>
+          <h3>Combos &amp; Dia do Noivo</h3>
+          <ul>
+            <li>Combo Cabelo + Barba completa</li>
+            <li>Sobrancelha na navalha ou pinça</li>
+            <li>Selagem térmica e camuflagem de fios</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
 
-                        <label for="senha">Crie uma senha para acompanhar o pedido</label>
-                        <input type="password" id="senha" name="senha" placeholder="Mínimo 6 caracteres" required>
-                    </fieldset>
+  <!-- SEÇÃO TABELA DE PREÇOS -->
+  <section id="precos" class="secao">
+    <div class="container">
+      <h2>Tabela de Valores</h2>
+      <p class="subtitulo">Transparência total. Pagamentos no Pix têm <strong>10% de desconto</strong> automático.</p>
 
-                    <fieldset>
-                        <legend>Sobre o atendimento</legend>
-                        <label for="servico">Tipo de serviço</label>
-                        <select id="servico" name="servico">
-                            <option value="cabelo">Corte de Cabelo</option>
-                            <option value="barba">Barba Tradicional</option>
-                            <option value="combo">Combo Cabelo + Barba</option>
-                        </select>
+      <table class="tabela-precos">
+        <thead>
+          <tr>
+            <th>Serviço</th>
+            <th>Duração</th>
+            <th>Investimento</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Corte Tradicional ou Degradê</td>
+            <td>45 min</td>
+            <td>R$ 55,00</td>
+          </tr>
+          <tr>
+            <td>Barboterapia com Toalha Quente</td>
+            <td>40 min</td>
+            <td>R$ 45,00</td>
+          </tr>
+          <tr>
+            <td>Combo Estilo &amp; Tradição (Corte + Barba)</td>
+            <td>1h 20min</td>
+            <td>R$ 90,00</td>
+          </tr>
+          <tr>
+            <td>Pacote Mensal VIP (4 Cortes + 2 Barbas)</td>
+            <td>Ilimitado no mês</td>
+            <td>R$ 190,00</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="3">☕ Café expresso, água saborizada e diagnóstico capilar inclusos em todos os serviços!</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
 
-                        <p class="label-grupo">Urgência do atendimento:</p>
-                        <div class="radio-grupo">
-                            <label for="normal">
-                                <input type="radio" id="normal" name="urgencia" value="normal" checked> Horário normal
-                            </label>
-                            <label for="encaixe">
-                                <input type="radio" id="encaixe" name="urgencia" value="encaixe"> Encaixe hoje
-                            </label>
-                        </div>
+  <!-- SEÇÃO FORMULÁRIO DE AGENDAMENTO -->
+  <section id="contato" class="secao secao-escura">
+    <div class="container">
+      <h2>Agende Seu Horário</h2>
+      <p class="subtitulo">Preencha seus dados abaixo e garanta sua cadeira sem espera.</p>
 
-                        <label for="mensagem">Descreva o corte ou estilo desejado</label>
-                        <textarea id="mensagem" name="mensagem" rows="4" placeholder="Ex: Degradê navalhado e barba alinhada..."></textarea>
-                    </fieldset>
+      <form class="formulario-reserva" action="#contato">
+        <fieldset>
+          <legend>Seus Dados de Cliente</legend>
 
-                    <div class="botoes-form">
-                        <button type="submit" class="botao">Enviar</button>
-                        <button type="reset" class="botao botao-limpar">Limpar</button>
-                    </div>
-                </form>
-            </div>
-        </section>
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Ex.: Arthur Pendragon" required>
 
-    </main>
+          <label for="email">Seu melhor e-mail</label>
+          <input type="email" id="email" name="email" placeholder="cliente@exemplo.com.br" required>
 
-    <!-- ETAPA 4 · RODAPÉ (tópico 10) -->
-    <footer class="rodape">
-        <div class="container">
-            <p>&copy; 2026 Barbearia Estilo & Tradição · Feito por <strong>Seu Nome</strong></p>
-            <p>
-                <a href="mailto:contato@estilotradicao.com.br">contato@estilotradicao.com.br</a> · 
-                <a href="https://github.com" target="_blank" rel="noopener noreferrer">Meu GitHub</a> · 
-                <a href="#topo">Voltar ao topo ↑</a>
-            </p>
+          <label for="senha">Crie um PIN de 4 dígitos para gerenciar sua reserva</label>
+          <input type="password" id="senha" name="senha" placeholder="••••" required>
+        </fieldset>
+
+        <fieldset>
+          <legend>Detalhes do Atendimento</legend>
+
+          <label for="servico">Escolha o ritual desejado</label>
+          <select id="servico" name="servico">
+            <option value="corte">Corte Tradicional ou Degradê (R$ 55)</option>
+            <option value="barba">Barboterapia com Toalha Quente (R$ 45)</option>
+            <option value="combo">Combo Estilo &amp; Tradição (R$ 90)</option>
+          </select>
+
+          <p class="label-grupo">Preferência de turno:</p>
+          <div class="grupo-radio">
+            <label for="turno-manha" class="radio-item">
+              <input type="radio" id="turno-manha" name="turno" value="manha" checked> Manhã / Almoço
+            </label>
+            <label for="turno-tarde" class="radio-item">
+              <input type="radio" id="turno-tarde" name="turno" value="tarde"> Tarde / Happy Hour
+            </label>
+          </div>
+
+          <label for="observacoes">Observações ou estilo de corte desejado</label>
+          <textarea id="observacoes" name="observacoes" rows="4" placeholder="Conte se prefere tesoura no topo, barba mais cheia, etc."></textarea>
+        </fieldset>
+
+        <div class="botoes-form">
+          <button type="submit" class="botao">Confirmar Reserva</button>
+          <button type="reset" class="botao botao-secundario">Limpar Campos</button>
         </div>
-    </footer>
+      </form>
+    </div>
+  </section>
 
-    <!-- ETAPA 8 · Tópico 22: ligue o js/script.js aqui (final do body)-->
-    <script src="js/script.js"></script>
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container">
+      <p>&copy; 2026 <strong>Barbearia Estilo e Tradição</strong> · Desenvolvido por <strong>Seu Nome</strong></p>
+      <p class="links-rodape">
+        <a href="mailto:contato@estiloetradicao.com.br">contato@estiloetradicao.com.br</a>
+        <span>•</span>
+        <a href="https://github.com" target="_blank" rel="noopener">Meu GitHub</a>
+        <span>•</span>
+        <a href="#topo">Voltar ao topo ↑</a>
+      </p>
+    </div>
+  </footer>
 
+  <!-- JAVASCRIPT EXTERNO -->
+  <script src="js/script.js"></script>
 </body>
-
 </html>

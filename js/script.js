@@ -1,84 +1,97 @@
 // =========================================================
-// JavaScript da landing page (tópicos 22 a 25)
-// Veja o resultado em: F12 > aba Console
+// TÓPICO 23: VARIÁVEIS E TIPOS DE DADOS
 // =========================================================
-
-// ETAPA 8 · Tópico 22
-// Escreva um console.log dizendo que o JS está funcionando.
-console.log("JavaScript da Barbearia Estilo & Tradição funcionando perfeitamente!");
-
-// ETAPA 8 · Tópico 23: variáveis e tipos
-// Crie: const nomeEmpresa (string), let anoFundacao e let anoAtual (number),
-// let orcamentoGratis (boolean). Mostre no Console o typeof de uma delas.
-const nomeEmpresa = "Barbearia Estilo & Tradição";
-let anoFundacao = 2020;
-let anoAtual = 2026;
+const nomeEmpresa = "Barbearia Estilo e Tradição";
+let anoFundacao = 2016;
 let orcamentoGratis = true;
 
-console.log("Tipo de dado da variável orcamentoGratis:", typeof orcamentoGratis);
+console.log("=== DIAGNÓSTICO DO SISTEMA ===");
+console.log("Estabelecimento:", nomeEmpresa, "| Tipo:", typeof nomeEmpresa);
+console.log("Ano de fundação:", anoFundacao, "| Tipo:", typeof anoFundacao);
+console.log("Diagnóstico capilar gratuito:", orcamentoGratis, "| Tipo:", typeof orcamentoGratis);
 
-// ETAPA 8 · Tópico 24: operadores
-// 1) Calcule os anos de mercado (anoAtual - anoFundacao) e mostre.
-let anosMercado = anoAtual - anoFundacao;
-console.log("Anos de mercado:", anosMercado);
+// =========================================================
+// TÓPICO 24: OPERADORES ARITMÉTICOS, RELACIONAIS E LÓGICOS
+// =========================================================
+const anoAtual = new Date().getFullYear();
+let anosDeMercado = anoAtual - anoFundacao;
 
-// 2) Calcule o preço de um serviço com 10% de desconto no Pix.
-let valorServico = 75.00; // Ex: Combo Cabelo + Barba
-let valorComDesconto = valorServico - (valorServico * 0.10);
-console.log("Valor do serviço com 10% de desconto no Pix: R$", valorComDesconto.toFixed(2));
+let valorCombo = 90;
+let descontoPix = valorCombo * 0.10; // 10% de desconto
+let valorFinalPix = valorCombo - descontoPix;
 
-// 3) Crie ganhaBrinde = valorServico >= 100 || clienteVip  e mostre.
 let clienteVip = false;
-let ganhaBrinde = valorServico >= 100 || clienteVip;
-console.log("Cliente ganhou brinde especial?", ganhaBrinde);
+let ganhaBrinde = valorCombo >= 90 || clienteVip; // Operador lógico OU (||)
 
-// ETAPA 8 · Tópico 25: if / else if / else
-// let hora = new Date().getHours();   // hora do relógio (0 a 23)
-// Monte a saudação: antes de 12 "Bom dia", antes de 18 "Boa tarde",
-// senão "Boa noite". Depois, use && para dizer se a loja está
-// ABERTA (das 9h às 18h) ou fechada.
+console.log(`Tradição: ${anosDeMercado} anos de portas abertas.`);
+console.log(`Combo Corte + Barba: R$ ${valorCombo},00 | No Pix (10% OFF): R$ ${valorFinalPix},00`);
+console.log("Cliente ganha pomada modeladora de brinde?", ganhaBrinde);
+
+// =========================================================
+// TÓPICO 25: CONDICIONAIS (if / else if / else)
+// =========================================================
 let hora = new Date().getHours();
 let saudacao = "";
 
-if (hora < 12) {
-    saudacao = "Bom dia";
-} else if (hora < 18) {
-    saudacao = "Boa tarde";
+if (hora >= 5 && hora < 12) {
+  saudacao = "Bom dia";
+} else if (hora >= 12 && hora < 18) {
+  saudacao = "Boa tarde";
 } else {
-    saudacao = "Boa noite";
+  saudacao = "Boa noite";
 }
 
-console.log("Saudação baseada na hora (" + hora + "h):", saudacao);
+// Funcionamento: das 9h às 20h (usando operador lógico &&)
+let lojaAberta = hora >= 9 && hora < 20;
+let mensagemStatus = lojaAberta
+  ? "🟢 Cadeiras disponíveis · Aberto agora (até 20h)"
+  : "🔴 Barbearia fechada · Agende para amanhã a partir das 9h";
 
-if (hora >= 9 && hora < 18) {
-    console.log("Status da Loja: ABERTA (Funcionamento das 9h às 18h)");
-} else {
-    console.log("Status da Loja: FECHADA no momento");
+// Atualiza também o selo visual na tela
+const badgeStatus = document.getElementById("status-loja");
+if (badgeStatus) {
+  badgeStatus.textContent = mensagemStatus;
 }
 
-// ETAPA 8 · Tópico 25: switch
-// let diaSemana = new Date().getDay();  // 0 = domingo ... 6 = sábado
-// Crie uma promoção diferente para pelo menos 3 dias (case + break)
-// e um default. Mostre no Console.
-let diaSemana = new Date().getDay();
+console.log(`${saudacao}! Status atual: ${mensagemStatus}`);
+
+// =========================================================
+// TÓPICO 25: ESTRUTURA DE ESCOLHA (switch)
+// =========================================================
+let diaSemana = new Date().getDay(); // 0 = Domingo ... 6 = Sábado
 let promocaoDoDia = "";
 
 switch (diaSemana) {
-    case 1:
-        promocaoDoDia = "Segunda do Corte: R$ 5,00 de desconto no corte tradicional!";
-        break;
-    case 3:
-        promocaoDoDia = "Quarta do Combo: Cabelo + Barba com valor promocional!";
-        break;
-    case 5:
-        promocaoDoDia = "Sexta do Visual: Bebida gelada cortesia da casa!";
-        break;
-    default:
-        promocaoDoDia = "Fique ligado em nossas novidades e agende seu horário!";
-        break;
+  case 1:
+    promocaoDoDia = "Segunda do Respeito: 15% OFF no corte social.";
+    break;
+  case 2:
+    promocaoDoDia = "Terça da Barba: Toalha quente + hidratação por R$ 38.";
+    break;
+  case 3:
+    promocaoDoDia = "Quarta Pai & Filho: Segundo corte com 50% de desconto.";
+    break;
+  case 4:
+    promocaoDoDia = "Quinta da Resenha: Combo Corte + Barba + Café especial por R$ 80.";
+    break;
+  case 5:
+    promocaoDoDia = "Sexta do Estilo: Sobrancelha na navalha grátis em qualquer serviço.";
+    break;
+  case 6:
+    promocaoDoDia = "Sábado Clássico: Atendimento estendido com café artesanal liberado!";
+    break;
+  default:
+    promocaoDoDia = "Domingo de descanso. Garanta seu horário para segunda-feira!";
+    break;
 }
 
 console.log("Promoção de hoje:", promocaoDoDia);
 
-// Por último: UM alert com a saudação, o nome da empresa e a promoção.
-alert(`${saudacao}! Bem-vindo à ${nomeEmpresa}.\n\nPromoção de hoje: ${promocaoDoDia}`);
+// =========================================================
+// MENSAGEM DE BOAS-VINDAS (ALERT)
+// =========================================================
+alert(
+  `${saudacao}! Bem-vindo à ${nomeEmpresa} (${anosDeMercado} anos de tradição).\n\n` +
+  `Status: ${mensagemStatus}\n` +
+  `Destaque de hoje: ${promocaoDoDia}`
+);
